@@ -37,7 +37,7 @@ jobs:
       - name: Check assets
         run: |
           ls -lh public/
-          ffprobe -v error -show_entries format=duration -of csv=p=0 public/paprika.mp4 public/huevo.mp4
+          for f in public/paprika.mp4 public/huevo.mp4; do ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
 
       - name: Render with Remotion (1440x2560, 2K vertical)
         run: npx remotion render src/index.ts Mueble500 out/mueble-500-2k.mp4 --codec=h264 --crf=18 --audio-codec=aac --scale=1.333 --concurrency=2 --overwrite
