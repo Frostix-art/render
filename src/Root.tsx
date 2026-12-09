@@ -10,8 +10,8 @@ export const RemotionRoot: React.FC = () => {
         component={Mueble500}
         durationInFrames={2253}
         fps={30}
-        width={1440}
-        height={2560}
+        width={1080}
+        height={1920}
         defaultProps={{}}
       />
     </>
