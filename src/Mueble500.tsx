@@ -188,23 +188,6 @@ export const Mueble500: React.FC = () => {
   void fps;
   void frame;
   return (
-    <div
-      style={{
-        width: 1440,
-        height: 2560,
-        overflow: "hidden",
-        background: "#0a0a0a",
-      }}
-    >
-      <div
-        style={{
-          position: "relative",
-          width: 1080,
-          height: 1920,
-          transform: "scale(1.3333333333)",
-          transformOrigin: "top left",
-        }}
-      >
     <AbsoluteFill style={{ background: "#0a0a0a", fontFamily: "Arial, sans-serif" }}>
       {/* ===== S1 HOOK: Paprika, video muteado ===== */}
       <Sequence from={0} durationInFrames={180}>
@@ -486,7 +469,5 @@ export const Mueble500: React.FC = () => {
         <Audio src={staticFile("s6.mp3")} />
       </Sequence>
     </AbsoluteFill>
-      </div>
-    </div>
   );
 };
