@@ -1,0 +1,1 @@
+{"dependencies":{"@remotion/cli":"4.0.404","react":"18.3.1","react-dom":"18.3.1","remotion":"4.0.404"},"name":"mueble-500-remotion","private":true,"scripts":{"render":"npx remotion render Mueble500 out/mueble-500.mp4 --codec=h264 --crf=20 --audio-codec=aac","studio":"npx remotion studio"},"version":"1.0.0"}
