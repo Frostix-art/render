@@ -15,6 +15,12 @@ on:
       - '.github/workflows/render-video.yml'
   workflow_dispatch:
 
+# Solo un render a la vez: un push nuevo cancela el anterior, así no
+# compiten dos ejecuciones publicando en la rama `rendered`.
+concurrency:
+  group: render-video
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -40,7 +46,10 @@ jobs:
           for f in public/paprika.mp4 public/huevo.mp4; do ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
 
       - name: Render with Remotion (1440x2560, 2K nativo con --scale=4/3)
-        run: npx remotion render src/index.ts Mueble500 out/mueble-500-2k.mp4 --codec=h264 --crf=18 --audio-codec=aac --scale=1.3333333333333333 --concurrency=2 --overwrite
+        # Bitrate fijo 6M: 105 s × 6 Mbps ≈ 79 MB + audio ≈ 81 MB, por debajo
+        # del límite de 100 MB por archivo de GitHub (antes con CRF 18 el
+        # video salía de 157 MB y el push a `rendered` era rechazado).
+        run: npx remotion render src/index.ts Mueble500 out/mueble-500-2k.mp4 --codec=h264 --video-bitrate=6M --audio-codec=aac --scale=1.3333333333333333 --concurrency=2 --overwrite
 
       - name: Upload video as artifact
         uses: actions/upload-artifact@v4
