@@ -39,8 +39,8 @@ jobs:
           ls -lh public/
           for f in public/paprika.mp4 public/huevo.mp4; do ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
 
-      - name: Render with Remotion (1440x2560, 2K nativo)
-        run: npx remotion render src/index.ts Mueble500 out/mueble-500-2k.mp4 --codec=h264 --crf=18 --audio-codec=aac --concurrency=2 --overwrite
+      - name: Render with Remotion (1440x2560, 2K nativo con --scale=4/3)
+        run: npx remotion render src/index.ts Mueble500 out/mueble-500-2k.mp4 --codec=h264 --crf=18 --audio-codec=aac --scale=1.3333333333333333 --concurrency=2 --overwrite
 
       - name: Upload video as artifact
         uses: actions/upload-artifact@v4
