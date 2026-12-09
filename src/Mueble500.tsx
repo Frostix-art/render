@@ -12,8 +12,9 @@ import {
   useVideoConfig,
 } from "remotion";
 
-// Segmentos en frames (30 fps). Voz Esqueleto, Fish Audio s2.1-pro-free.
-// s1: 0-180 | s2: 180-623 | s3: 623-995 | s4: 995-1469 | s5: 1469-1887 | s6: 1887-2253
+// Segmentos en frames (30 fps). Voz Valentino, Fish Audio s2.1-pro-free.
+// s1: 0-268 | s2: 268-862 | s3: 862-1416 | s4: 1416-2059 | s5: 2059-2650 | s6: 2650-3153
+// Total: 3153 frames = 105.1 s
 const FPS = 30;
 
 const pop = (frame: number, fps: number, delay = 0) =>
@@ -190,7 +191,7 @@ export const Mueble500: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#0a0a0a", fontFamily: "Arial, sans-serif" }}>
       {/* ===== S1 HOOK: Paprika, video muteado ===== */}
-      <Sequence from={0} durationInFrames={180}>
+      <Sequence from={0} durationInFrames={268}>
         <OffthreadVideo
           src={staticFile("paprika.mp4")}
           volume={0}
@@ -232,7 +233,7 @@ export const Mueble500: React.FC = () => {
       </Sequence>
 
       {/* ===== S2 CONTEXTO: Paprika continúa ===== */}
-      <Sequence from={180} durationInFrames={443}>
+      <Sequence from={268} durationInFrames={594}>
         <OffthreadVideo
           src={staticFile("paprika.mp4")}
           volume={0}
@@ -279,9 +280,28 @@ export const Mueble500: React.FC = () => {
         <Audio src={staticFile("s2.mp3")} />
       </Sequence>
 
-      {/* ===== S3 GIRO: timeline ===== */}
-      <Sequence from={623} durationInFrames={372}>
-        <AbsoluteFill style={{ background: "#8b0000", paddingTop: 110 }}>
+      {/* ===== S3 GIRO: timeline, video de Paprika en bucle detrás ===== */}
+      <Sequence from={862} durationInFrames={554}>
+        <OffthreadVideo
+          src={staticFile("paprika_loop.mp4")}
+          volume={0}
+          startFrom={774}
+          style={{ width: "100%", height: "100%", objectFit: "cover" }}
+        />
+        <AbsoluteFill
+          style={{
+            background:
+              "linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0.65) 100%)",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            top: 110,
+            left: 40,
+            right: 40,
+          }}
+        >
           <div
             style={{
               color: "#fff",
@@ -298,13 +318,32 @@ export const Mueble500: React.FC = () => {
           <TimelineCard title="ELLA LO DEVUELVE" sub="Pensó que ahí quedaba" delay={70} />
           <TimelineCard title="3 DIC: “YA NO VENGAS”" sub="Recursos Humanos la da de baja" delay={130} />
           <TimelineCard title="NO LE DICEN QUÉ REGLA ROMPIÓ" sub="Y ella no firma nada" delay={190} />
-        </AbsoluteFill>
+        </div>
         <Audio src={staticFile("s3.mp3")} />
       </Sequence>
 
-      {/* ===== S4 REACCIONES OFICIALES EN X ===== */}
-      <Sequence from={995} durationInFrames={474}>
-        <AbsoluteFill style={{ background: "#0f1419", paddingTop: 90 }}>
+      {/* ===== S4 REACCIONES OFICIALES EN X: Paprika en bucle detrás ===== */}
+      <Sequence from={1416} durationInFrames={643}>
+        <OffthreadVideo
+          src={staticFile("paprika_loop.mp4")}
+          volume={0}
+          startFrom={1328}
+          style={{ width: "100%", height: "100%", objectFit: "cover" }}
+        />
+        <AbsoluteFill
+          style={{
+            background:
+              "linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0.65) 100%)",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            top: 90,
+            left: 40,
+            right: 40,
+          }}
+        >
           <div
             style={{
               color: "#fff",
@@ -357,12 +396,12 @@ export const Mueble500: React.FC = () => {
           >
             TRADUCCIÓN: NADIE SE HACE CARGO DEL CARTÓN 🤷
           </div>
-        </AbsoluteFill>
+        </div>
         <Audio src={staticFile("s4.mp3")} />
       </Sequence>
 
       {/* ===== S5 MARCAS SE SUBEN: Huevo San Juan ===== */}
-      <Sequence from={1469} durationInFrames={418}>
+      <Sequence from={2059} durationInFrames={591}>
         <OffthreadVideo
           src={staticFile("huevo.mp4")}
           volume={0}
@@ -415,7 +454,7 @@ export const Mueble500: React.FC = () => {
       </Sequence>
 
       {/* ===== S6 CIERRE ===== */}
-      <Sequence from={1887} durationInFrames={366}>
+      <Sequence from={2650} durationInFrames={503}>
         <Img
           src={staticFile("casita.jpg")}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
@@ -463,7 +502,7 @@ export const Mueble500: React.FC = () => {
             DÉJALO EN LOS COMENTARIOS 👇
           </div>
           <div style={{ color: "#fff", fontSize: 30, marginTop: 20, opacity: 0.85 }}>
-            FROSTIX · Voz: Esqueleto
+            FROSTIX · Voz: Valentino
           </div>
         </div>
         <Audio src={staticFile("s6.mp3")} />
