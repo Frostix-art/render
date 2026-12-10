@@ -284,7 +284,6 @@ export const Cinepolis: React.FC = () => {
               fontWeight: 900,
               textAlign: "center",
               fontFamily: "Arial Black, sans-serif",
-              marginBottom: 24,
               lineHeight: 1.15,
             }}
           >
@@ -292,6 +291,15 @@ export const Cinepolis: React.FC = () => {
             <br />
             LAS PALMAS
           </div>
+        </div>
+        <div
+          style={{
+            position: "absolute",
+            top: 620,
+            left: 40,
+            right: 40,
+          }}
+        >
           <div
             style={{
               background: "#fff",
