@@ -14,7 +14,8 @@ import {
 
 // Segmentos en frames (30 fps). Voz Valentino, Fish Audio s2.1-pro-free.
 // s1: 0-268 | s2: 268-862 | s3: 862-1416 | s4: 1416-2059 | s5: 2059-2650 | s6: 2650-3153
-// Total: 3153 frames = 105.1 s
+// s7: 3153-3921 (Vollmond/Dulces Kalu + Scrub Daddy, clip @paprikalilith muteado)
+// Total: 3921 frames = 130.7 s
 const FPS = 30;
 
 const pop = (frame: number, fps: number, delay = 0) =>
@@ -432,7 +433,7 @@ export const Mueble500: React.FC = () => {
             position: "absolute",
             left: 40,
             right: 40,
-            bottom: 320,
+            bottom: 560,
             background: "#7b2ff7",
             borderRadius: 24,
             padding: "22px 28px",
@@ -506,6 +507,85 @@ export const Mueble500: React.FC = () => {
           </div>
         </div>
         <Audio src={staticFile("s6.mp3")} />
+      </Sequence>
+
+      {/* ===== S7 ACTUALIZACIÓN: el mueble con chocolates (nuevo cierre) ===== */}
+      {/* Vollmond: primeros 25.6 s del clip original @paprikalilith (69.3 s), muteado.
+          Audio s7.mp3 (Valentino, 24.973 s = 749 frames) + 19 frames de cola,
+          mismo margen que S1-S6. Total: 3153 + 768 = 3921 frames = 130.7 s. */}
+      <Sequence from={3153} durationInFrames={768}>
+        <OffthreadVideo
+          src={staticFile("vollmond.mp4")}
+          volume={0}
+          style={{ width: "100%", height: "100%", objectFit: "cover" }}
+        />
+        <AbsoluteFill
+          style={{
+            background:
+              "linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.6) 100%)",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            top: 90,
+            left: 40,
+            right: 40,
+          }}
+        >
+          <div
+            style={{
+              color: "#FFD400",
+              fontSize: 52,
+              fontWeight: 900,
+              fontFamily: "Arial Black, sans-serif",
+            }}
+          >
+            ¡ACTUALIZACIÓN! 🍫
+          </div>
+          <div
+            style={{
+              color: "#fff",
+              fontSize: 64,
+              fontWeight: 900,
+              lineHeight: 1.08,
+              fontFamily: "Arial Black, sans-serif",
+              marginBottom: 36,
+            }}
+          >
+            EL MUEBLE VOLVIÓ…
+            <br />
+            ¡CON CHOCOLATES!
+          </div>
+          <TimelineCard
+            title="DULCES KALU · 100% MEXICANA"
+            sub="Exhibidor lleno de chocolates Vollmond + bolsa de Pela Frut"
+            delay={10}
+          />
+          <TimelineCard
+            title="SCRUB DADDY TAMBIÉN SE SUMÓ"
+            sub="Exhibidores nuevos + comida, arena y premios para sus mascotas"
+            delay={70}
+          />
+          <div
+            style={{
+              background: "#fff",
+              borderRadius: 24,
+              margin: "0 50px 24px",
+              padding: "26px 32px",
+            }}
+          >
+            <div style={{ fontSize: 36, lineHeight: 1.35, color: "#111", fontStyle: "italic" }}>
+              “A mí y a los gatitos ya nos permitieron tener nuestro propio mueble
+              y esta vez viene con todo y chocolates incluidos”
+            </div>
+            <div style={{ fontSize: 30, color: "#555", marginTop: 10 }}>
+              — Paprika · @paprikalilith · 9 dic 2026
+            </div>
+          </div>
+        </div>
+        <Caption lines={["EL CARTÓN QUE LE QUITARON…", "VOLVIÓ MULTIPLICADO 🍫"]} />
+        <Audio src={staticFile("s7.mp3")} />
       </Sequence>
     </AbsoluteFill>
   );
