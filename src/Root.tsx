@@ -7,6 +7,7 @@ import { OvniChignahuapan } from "./OvniChignahuapan";
 import { BacheHermosillo } from "./BacheHermosillo";
 import { Cinepolis } from "./Cinepolis";
 import { ToroMorelia } from "./ToroMorelia";
+import { BorregoNava } from "./BorregoNava";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -63,6 +64,14 @@ export const RemotionRoot: React.FC = () => {
         id="ToroMorelia"
         component={ToroMorelia}
         durationInFrames={1942}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BorregoNava"
+        component={BorregoNava}
+        durationInFrames={2461}
         fps={30}
         width={1080}
         height={1920}
