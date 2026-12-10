@@ -9,6 +9,7 @@ import { Cinepolis } from "./Cinepolis";
 import { ToroMorelia } from "./ToroMorelia";
 import { BorregoNava } from "./BorregoNava";
 import { OsoPolar } from "./OsoPolar";
+import { VacaPacificadora } from "./VacaPacificadora";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -81,6 +82,14 @@ export const RemotionRoot: React.FC = () => {
         id="OsoPolar"
         component={OsoPolar}
         durationInFrames={1885}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="VacaPacificadora"
+        component={VacaPacificadora}
+        durationInFrames={1934}
         fps={30}
         width={1080}
         height={1920}
