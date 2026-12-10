@@ -23,8 +23,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: OsoPolar
-  OUTPUT: oso-polar-2k.mp4
+  COMPOSITION: VacaPacificadora
+  OUTPUT: vaca-pacificadora-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
