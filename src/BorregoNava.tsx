@@ -98,10 +98,13 @@ const Caption: React.FC<{ lines: string[]; delay?: number }> = ({
   );
 };
 
-// Banda opaca inferior: tapa la caja de acusación del repost ("ACUSAN A 'EL
-// BORREGO' NAVA DE CHOCAR UN AUTO...") que está en y ~1545-1770 y reaparece
-// en cada vuelta del bucle. Va en S1-S5 (clip con bucle); S6 usa foto fija
-// sin caja, así que no la lleva. Los captions se dibujan ENCIMA de la banda.
+// Banda opaca inferior: tapa la caja de acusación del repost, que es un bloque
+// de texto que CAMBIA por escena ("ACUSAN A 'EL BORREGO' NAVA...", "LA MUJER
+// SEÑALÓ QUE SE DIO A LA FUGA...", "LE PEGÓ A NUESTRO COCHE...") y ocupa
+// y ~1350-1770 según el número de líneas. La primera banda (y 1490-1770,
+// opacidad 0.9) quedó corta y el texto se traslucía: por eso esta va de
+// y 1350 a 1770 y es NEGRO SÓLIDO. Va en S1-S5 (clip con bucle); S6 usa foto
+// fija sin caja, así que no la lleva. Los captions se dibujan ENCIMA.
 const BottomBand: React.FC = () => (
   <div
     style={{
@@ -109,8 +112,8 @@ const BottomBand: React.FC = () => (
       left: 0,
       right: 0,
       bottom: 150,
-      height: 280,
-      background: "rgba(0,0,0,0.9)",
+      height: 420,
+      background: "#000",
     }}
   />
 );
