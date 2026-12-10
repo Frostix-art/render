@@ -4,6 +4,7 @@ import { Mueble500 } from "./Mueble500";
 import { LordNochebuena } from "./LordNochebuena";
 import { LadyOxxo } from "./LadyOxxo";
 import { OvniChignahuapan } from "./OvniChignahuapan";
+import { BacheHermosillo } from "./BacheHermosillo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -36,6 +37,14 @@ export const RemotionRoot: React.FC = () => {
         id="OvniChignahuapan"
         component={OvniChignahuapan}
         durationInFrames={2284}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BacheHermosillo"
+        component={BacheHermosillo}
+        durationInFrames={2131}
         fps={30}
         width={1080}
         height={1920}
