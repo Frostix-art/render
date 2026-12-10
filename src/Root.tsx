@@ -8,6 +8,7 @@ import { BacheHermosillo } from "./BacheHermosillo";
 import { Cinepolis } from "./Cinepolis";
 import { ToroMorelia } from "./ToroMorelia";
 import { BorregoNava } from "./BorregoNava";
+import { OsoPolar } from "./OsoPolar";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -72,6 +73,14 @@ export const RemotionRoot: React.FC = () => {
         id="BorregoNava"
         component={BorregoNava}
         durationInFrames={2461}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OsoPolar"
+        component={OsoPolar}
+        durationInFrames={1885}
         fps={30}
         width={1080}
         height={1920}
