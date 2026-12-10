@@ -98,6 +98,23 @@ const Caption: React.FC<{ lines: string[]; delay?: number }> = ({
   );
 };
 
+// Banda opaca inferior: tapa la caja de acusación del repost ("ACUSAN A 'EL
+// BORREGO' NAVA DE CHOCAR UN AUTO...") que está en y ~1545-1770 y reaparece
+// en cada vuelta del bucle. Va en S1-S5 (clip con bucle); S6 usa foto fija
+// sin caja, así que no la lleva. Los captions se dibujan ENCIMA de la banda.
+const BottomBand: React.FC = () => (
+  <div
+    style={{
+      position: "absolute",
+      left: 0,
+      right: 0,
+      bottom: 150,
+      height: 280,
+      background: "rgba(0,0,0,0.9)",
+    }}
+  />
+);
+
 // Caja opaca arriba (mismo estilo que Caption) para tapar el logo del repost
 // en el cierre, donde la foto fija deja el logo muy visible.
 const TopCaption: React.FC<{ lines: { text: string; color: string }[] }> = ({
@@ -172,6 +189,7 @@ export const BorregoNava: React.FC = () => {
         >
           <Chip text="🤔 ¿A QUIÉN LE CREES?" delay={10} />
         </div>
+        <BottomBand />
         <Caption lines={["UN FAMOSO, UN RASPÓN", "Y DOS VERSIONES"]} />
         <Audio src={staticFile("bn_s1.mp3")} />
       </Sequence>
@@ -240,6 +258,7 @@ export const BorregoNava: React.FC = () => {
             </div>
           </div>
         </div>
+        <BottomBand />
         <Caption lines={["SE VA DANDO A LA FUGA, DICE ELLA"]} />
         <Audio src={staticFile("bn_s2.mp3")} />
       </Sequence>
@@ -305,6 +324,7 @@ export const BorregoNava: React.FC = () => {
             <Chip text="600 M DE PERSECUCIÓN" bg="#fff" delay={70} />
           </div>
         </div>
+        <BottomBand />
         <Caption lines={["ÉL DICE QUE LO QUERÍAN EXTORSIONAR"]} />
         <Audio src={staticFile("bn_s3.mp3")} />
       </Sequence>
@@ -360,6 +380,7 @@ export const BorregoNava: React.FC = () => {
             <Chip text="¿GOLPE O NO?" bg="#fff" delay={70} />
           </div>
         </div>
+        <BottomBand />
         <Caption lines={["EL ÚNICO GOLPE VISIBLE:", "EL DEL ESPEJO"]} />
         <Audio src={staticFile("bn_s4.mp3")} />
       </Sequence>
@@ -426,6 +447,7 @@ export const BorregoNava: React.FC = () => {
             <Chip text="NADIE LO VIO" bg="#fff" delay={70} />
           </div>
         </div>
+        <BottomBand />
         <Caption lines={["NADIE HA PROBADO", "QUIÉN MIENTE"]} />
         <Audio src={staticFile("bn_s5.mp3")} />
       </Sequence>
