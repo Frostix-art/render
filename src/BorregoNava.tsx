@@ -100,11 +100,14 @@ const Caption: React.FC<{ lines: string[]; delay?: number }> = ({
 
 // Banda opaca inferior: tapa la caja de acusación del repost, que es un bloque
 // de texto que CAMBIA por escena ("ACUSAN A 'EL BORREGO' NAVA...", "LA MUJER
-// SEÑALÓ QUE SE DIO A LA FUGA...", "LE PEGÓ A NUESTRO COCHE...") y ocupa
-// y ~1350-1770 según el número de líneas. La primera banda (y 1490-1770,
-// opacidad 0.9) quedó corta y el texto se traslucía: por eso esta va de
-// y 1350 a 1770 y es NEGRO SÓLIDO. Va en S1-S5 (clip con bucle); S6 usa foto
-// fija sin caja, así que no la lleva. Los captions se dibujan ENCIMA.
+// SEÑALÓ QUE SE DIO A LA FUGA...", "LE PEGÓ A NUESTRO COCHE..."). MEDIDO con
+// detector de grises en los 30 s del clip fuente: el bloque llega hasta
+// y ~1282 (caption "LA MUJER SEÑALÓ", t=14-19 s) y hasta y ~1383 (caption
+// "ACUSAN...", t=0-11 s); desaparece a partir de t~20 s. Por eso la banda va
+// de y 1220 a 1770 (60 px de margen sobre el punto más alto) y es NEGRO
+// SÓLIDO. Las dos bandas anteriores fallaron por medir un solo cuadro
+// (1490 y 1350). Va en S1-S5 (clip con bucle); S6 usa foto fija sin caja,
+// así que no la lleva. Los captions se dibujan ENCIMA.
 const BottomBand: React.FC = () => (
   <div
     style={{
@@ -112,7 +115,7 @@ const BottomBand: React.FC = () => (
       left: 0,
       right: 0,
       bottom: 150,
-      height: 420,
+      height: 550,
       background: "#000",
     }}
   />
