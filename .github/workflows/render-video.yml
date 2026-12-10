@@ -5,6 +5,10 @@ name: Render video
 # (remotion.dev/docs/ssr) — workflow_dispatch + upload-artifact.
 # Además publica el MP4 en la rama `rendered` para bajarlo sin login.
 # Se dispara desde la pestaña Actions > Render video > Run workflow.
+#
+# VIDEO ACTUAL: se cambia editando las dos variables de env.
+# - Mueble500: COMPOSITION=Mueble500, OUTPUT=mueble-500-2k.mp4
+# - LordNochebuena: COMPOSITION=LordNochebuena, OUTPUT=lord-nochebuena-2k.mp4
 
 on:
   push:
@@ -14,6 +18,10 @@ on:
       - 'package.json'
       - '.github/workflows/render-video.yml'
   workflow_dispatch:
+
+env:
+  COMPOSITION: LordNochebuena
+  OUTPUT: lord-nochebuena-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
@@ -43,30 +51,30 @@ jobs:
       - name: Check assets
         run: |
           ls -lh public/
-          for f in public/paprika.mp4 public/huevo.mp4; do ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
+          for f in public/*.mp4; do echo "== $f"; ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
 
       - name: Render with Remotion (1440x2560, 2K nativo con --scale=4/3)
-        # Bitrate fijo 6M: 105 s × 6 Mbps ≈ 79 MB + audio ≈ 81 MB, por debajo
+        # Bitrate fijo 6M: ~71 s × 6 Mbps ≈ 53 MB + audio, por debajo
         # del límite de 100 MB por archivo de GitHub (antes con CRF 18 el
         # video salía de 157 MB y el push a `rendered` era rechazado).
-        run: npx remotion render src/index.ts Mueble500 out/mueble-500-2k.mp4 --codec=h264 --video-bitrate=6M --audio-codec=aac --scale=1.3333333333333333 --concurrency=2 --overwrite
+        run: npx remotion render src/index.ts ${{ env.COMPOSITION }} out/${{ env.OUTPUT }} --codec=h264 --video-bitrate=6M --audio-codec=aac --scale=1.3333333333333333 --concurrency=2 --overwrite
 
       - name: Upload video as artifact
         uses: actions/upload-artifact@v4
         with:
-          name: mueble-500-2k
-          path: out/mueble-500-2k.mp4
+          name: ${{ env.OUTPUT }}
+          path: out/${{ env.OUTPUT }}
 
       - name: Publish rendered video to branch `rendered`
         run: |
-          ls -lh out/mueble-500-2k.mp4
-          ffprobe -v error -show_entries stream=codec_name,width,height -show_entries format=duration -of default=noprint_wrappers=1 out/mueble-500-2k.mp4
-          cp out/mueble-500-2k.mp4 /tmp/mueble-500-2k.mp4
+          ls -lh out/${{ env.OUTPUT }}
+          ffprobe -v error -show_entries stream=codec_name,width,height -show_entries format=duration -of default=noprint_wrappers=1 out/${{ env.OUTPUT }}
+          cp out/${{ env.OUTPUT }} /tmp/${{ env.OUTPUT }}
           git config user.name "FROSTIX render bot"
           git config user.email "frostix-render@users.noreply.github.com"
           git checkout --orphan rendered
           git rm -rf . || true
-          cp /tmp/mueble-500-2k.mp4 ./mueble-500-2k.mp4
-          git add mueble-500-2k.mp4
-          git commit -m "Render Mueble500 2K (1440x2560)"
+          cp /tmp/${{ env.OUTPUT }} ./${{ env.OUTPUT }}
+          git add ${{ env.OUTPUT }}
+          git commit -m "Render ${{ env.COMPOSITION }} 2K (1440x2560)"
           git push -f origin rendered
