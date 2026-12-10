@@ -12,6 +12,7 @@ name: Render video
 # - LadyOxxo: COMPOSITION=LadyOxxo, OUTPUT=lady-oxxo-2k.mp4
 # - OvniChignahuapan: COMPOSITION=OvniChignahuapan, OUTPUT=ovni-chignahuapan-2k.mp4
 # - BacheHermosillo: COMPOSITION=BacheHermosillo, OUTPUT=bache-hermosillo-2k.mp4
+# - SantaLosCabos: COMPOSITION=SantaLosCabos, OUTPUT=santa-los-cabos-2k.mp4
 
 on:
   push:
@@ -23,8 +24,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: VacaPacificadora
-  OUTPUT: vaca-pacificadora-2k.mp4
+  COMPOSITION: SantaLosCabos
+  OUTPUT: santa-los-cabos-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
