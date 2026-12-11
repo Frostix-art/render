@@ -11,6 +11,7 @@ import { BorregoNava } from "./BorregoNava";
 import { OsoPolar } from "./OsoPolar";
 import { VacaPacificadora } from "./VacaPacificadora";
 import { SantaLosCabos } from "./SantaLosCabos";
+import { TrenNavideno } from "./TrenNavideno";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -99,6 +100,14 @@ export const RemotionRoot: React.FC = () => {
         id="SantaLosCabos"
         component={SantaLosCabos}
         durationInFrames={1823}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="TrenNavideno"
+        component={TrenNavideno}
+        durationInFrames={2220}
         fps={30}
         width={1080}
         height={1920}
