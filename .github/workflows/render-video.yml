@@ -15,6 +15,7 @@ name: Render video
 # - SantaLosCabos: COMPOSITION=SantaLosCabos, OUTPUT=santa-los-cabos-2k.mp4
 # - TrenNavideno: COMPOSITION=TrenNavideno, OUTPUT=tren-navideno-2k.mp4
 # - PunchMono: COMPOSITION=PunchMono, OUTPUT=punch-mono-2k.mp4
+# - ElfoNavideno: COMPOSITION=ElfoNavideno, OUTPUT=elfo-navideno-2k.mp4
 
 on:
   push:
@@ -26,8 +27,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: PunchMono
-  OUTPUT: punch-mono-2k.mp4
+  COMPOSITION: ElfoNavideno
+  OUTPUT: elfo-navideno-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
