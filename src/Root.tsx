@@ -13,6 +13,7 @@ import { VacaPacificadora } from "./VacaPacificadora";
 import { SantaLosCabos } from "./SantaLosCabos";
 import { TrenNavideno } from "./TrenNavideno";
 import { PunchMono } from "./PunchMono";
+import { ElfoNavideno } from "./ElfoNavideno";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -117,6 +118,14 @@ export const RemotionRoot: React.FC = () => {
         id="PunchMono"
         component={PunchMono}
         durationInFrames={2031}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ElfoNavideno"
+        component={ElfoNavideno}
+        durationInFrames={2016}
         fps={30}
         width={1080}
         height={1920}
