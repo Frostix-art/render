@@ -11,11 +11,6 @@ name: Render video
 # - LordNochebuena: COMPOSITION=LordNochebuena, OUTPUT=lord-nochebuena-2k.mp4
 # - LadyOxxo: COMPOSITION=LadyOxxo, OUTPUT=lady-oxxo-2k.mp4
 # - OvniChignahuapan: COMPOSITION=OvniChignahuapan, OUTPUT=ovni-chignahuapan-2k.mp4
-# - BacheHermosillo: COMPOSITION=BacheHermosillo, OUTPUT=bache-hermosillo-2k.mp4
-# - SantaLosCabos: COMPOSITION=SantaLosCabos, OUTPUT=santa-los-cabos-2k.mp4
-# - TrenNavideno: COMPOSITION=TrenNavideno, OUTPUT=tren-navideno-2k.mp4
-# - PunchMono: COMPOSITION=PunchMono, OUTPUT=punch-mono-2k.mp4
-# - ElfoNavideno: COMPOSITION=ElfoNavideno, OUTPUT=elfo-navideno-2k.mp4
 
 on:
   push:
@@ -27,8 +22,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: ElfoNavideno
-  OUTPUT: elfo-navideno-2k.mp4
+  COMPOSITION: PerritaMazatlan
+  OUTPUT: perrita-mazatlan-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
@@ -61,7 +56,7 @@ jobs:
           for f in public/*.mp4; do echo "== $f"; ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
 
       - name: Render with Remotion (1440x2560, 2K nativo con --scale=4/3)
-        # Bitrate fijo 6M: ~71 s × 6 Mbps ≈ 53 MB + audio, por debajo
+        # Bitrate fijo 6M: ~76 s × 6 Mbps ≈ 57 MB + audio, por debajo
         # del límite de 100 MB por archivo de GitHub (antes con CRF 18 el
         # video salía de 157 MB y el push a `rendered` era rechazado).
         run: npx remotion render src/index.ts ${{ env.COMPOSITION }} out/${{ env.OUTPUT }} --codec=h264 --video-bitrate=6M --audio-codec=aac --scale=1.3333333333333333 --concurrency=2 --overwrite
