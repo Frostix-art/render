@@ -14,6 +14,8 @@ import { SantaLosCabos } from "./SantaLosCabos";
 import { TrenNavideno } from "./TrenNavideno";
 import { PunchMono } from "./PunchMono";
 import { ElfoNavideno } from "./ElfoNavideno";
+import { PerritaMazatlan } from "./PerritaMazatlan";
+
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -130,6 +132,7 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Composition id="PerritaMazatlan" component={PerritaMazatlan} durationInFrames={2127} fps={30} width={1080} height={1920} />
     </>
   );
 };
