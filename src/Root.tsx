@@ -138,7 +138,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PerritaMazatlan" component={PerritaMazatlan} durationInFrames={2127} fps={30} width={1080} height={1920} />
       <Composition id="PosadaOxxo" component={PosadaOxxo} durationInFrames={1898} fps={30} width={1080} height={1920} />
       <Composition id="CasaUp" component={CasaUp} durationInFrames={2400} fps={30} width={1080} height={1920} />
-      <Composition id="GaseroNavideno" component={GaseroNavideno} durationInFrames={1849} fps={30} width={1080} height={1920} />
+      <Composition id="GaseroNavideno" component={GaseroNavideno} durationInFrames={2179} fps={30} width={1080} height={1920} />
     </>
   );
 };

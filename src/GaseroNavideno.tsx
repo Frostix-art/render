@@ -14,9 +14,9 @@ import {
 // GASERO NAVIDEÑO "JINGLE BELLS, GAS" — video estilo V2. Voz Vos tierna. SIN créditos en pantalla.
 // Clip: mismo metraje del original @cosasdegaseros (dic 2023) en su reupload limpio dic 2026
 // @pueblacapitalmx (sin la marca quemada inferior del original; sin texto quemado visible).
-// s1: 0-261 (8.10s) | s2: 261-639 (11.99s) | s3: 639-965 (10.24s)
-// s4: 965-1295 (10.37s) | s5: 1295-1672 (11.96s) | s6: 1672-1849 (5.28s)
-// Total: 1849 frames = 61.6 s
+// INTRO con audio original: 0-330 (11s, clip 0.5-11.5s, el canto "gas gas gas")
+// s1: 330-591 | s2: 591-969 | s3: 969-1295 | s4: 1295-1625 | s5: 1625-2002 | s6: 2002-2179
+// Total: 2179 frames = 72.6 s. SIN overlay oscuro: fondo a brillo completo (pedido de Zamuel).
 const FPS = 30;
 
 const pop = (frame: number, fps: number, delay = 0) =>
@@ -96,18 +96,35 @@ export const GaseroNavideno: React.FC = () => {
   void frame;
   return (
     <AbsoluteFill style={{ background: "#0a0a0a", fontFamily: "Arial, sans-serif" }}>
+      {/* ===== INTRO: clip original CON audio (el canto) ===== */}
+      <Sequence from={0} durationInFrames={330}>
+        <OffthreadVideo
+          src={staticFile("gas.mp4")}
+          startFrom={15}
+          style={{ width: "100%", height: "100%", objectFit: "cover" }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            top: 70,
+            left: 40,
+            display: "flex",
+            gap: 14,
+            flexWrap: "wrap",
+            width: 1000,
+          }}
+        >
+          <Chip text="🔊 ESCUCHA ESTO" delay={10} />
+        </div>
+        <Caption lines={["JINGLE BELLS…", "DE GAS"]} />
+      </Sequence>
+
       {/* ===== S1 HOOK: clip original muteado ===== */}
-      <Sequence from={0} durationInFrames={261}>
+      <Sequence from={330} durationInFrames={261}>
         <OffthreadVideo
           src={staticFile("gas.mp4")}
           volume={0}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.15) 55%, rgba(0,0,0,0.55) 100%)",
-          }}
         />
         <div
           style={{
@@ -127,18 +144,12 @@ export const GaseroNavideno: React.FC = () => {
       </Sequence>
 
       {/* ===== S2 LO QUE SE VE: clip continúa ===== */}
-      <Sequence from={261} durationInFrames={378}>
+      <Sequence from={591} durationInFrames={378}>
         <OffthreadVideo
           src={staticFile("gas.mp4")}
           volume={0}
           startFrom={261}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.5) 100%)",
-          }}
         />
         <div
           style={{
@@ -159,18 +170,12 @@ export const GaseroNavideno: React.FC = () => {
       </Sequence>
 
       {/* ===== S3 EL TALENTO: tarjeta sobre bucle ===== */}
-      <Sequence from={639} durationInFrames={326}>
+      <Sequence from={969} durationInFrames={326}>
         <OffthreadVideo
           src={staticFile("gas_loop.mp4")}
           volume={0}
           startFrom={629}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.6) 100%)",
-          }}
         />
         <div
           style={{
@@ -187,6 +192,7 @@ export const GaseroNavideno: React.FC = () => {
               fontWeight: 900,
               textAlign: "center",
               fontFamily: "Arial Black, sans-serif",
+              textShadow: "0 4px 18px rgba(0,0,0,0.85)",
               marginBottom: 24,
             }}
           >
@@ -216,18 +222,12 @@ export const GaseroNavideno: React.FC = () => {
       </Sequence>
 
       {/* ===== S4 EL GIRO: es de 2023 ===== */}
-      <Sequence from={965} durationInFrames={330}>
+      <Sequence from={1295} durationInFrames={330}>
         <OffthreadVideo
           src={staticFile("gas_loop.mp4")}
           volume={0}
           startFrom={955}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0.65) 100%)",
-          }}
         />
         <div
           style={{
@@ -244,6 +244,7 @@ export const GaseroNavideno: React.FC = () => {
               fontWeight: 900,
               textAlign: "center",
               fontFamily: "Arial Black, sans-serif",
+              textShadow: "0 4px 18px rgba(0,0,0,0.85)",
               marginBottom: 24,
             }}
           >
@@ -276,16 +277,10 @@ export const GaseroNavideno: React.FC = () => {
       </Sequence>
 
       {/* ===== S5 DEBATE: foto fija del camión ===== */}
-      <Sequence from={1295} durationInFrames={377}>
+      <Sequence from={1625} durationInFrames={377}>
         <Img
           src={staticFile("gas_camion.jpg")}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.6) 100%)",
-          }}
         />
         <div
           style={{
@@ -302,6 +297,7 @@ export const GaseroNavideno: React.FC = () => {
               fontWeight: 900,
               textAlign: "center",
               fontFamily: "Arial Black, sans-serif",
+              textShadow: "0 4px 18px rgba(0,0,0,0.85)",
               marginBottom: 24,
             }}
           >
@@ -324,16 +320,10 @@ export const GaseroNavideno: React.FC = () => {
       </Sequence>
 
       {/* ===== S6 CIERRE: foto fija — SIN créditos ===== */}
-      <Sequence from={1672} durationInFrames={177}>
+      <Sequence from={2002} durationInFrames={177}>
         <Img
           src={staticFile("gas_cierre.jpg")}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.15) 55%, rgba(0,0,0,0.6) 100%)",
-          }}
         />
         <div
           style={{
@@ -345,6 +335,7 @@ export const GaseroNavideno: React.FC = () => {
             fontSize: 66,
             fontWeight: 900,
             lineHeight: 1.1,
+            textShadow: "0 4px 18px rgba(0,0,0,0.85)",
             fontFamily: "Arial Black, sans-serif",
           }}
         >
@@ -361,10 +352,10 @@ export const GaseroNavideno: React.FC = () => {
             textAlign: "center",
           }}
         >
-          <div style={{ color: "#fff", fontSize: 52, fontWeight: 900 }}>
+          <div style={{ color: "#fff", fontSize: 52, fontWeight: 900, textShadow: "0 4px 18px rgba(0,0,0,0.85)" }}>
             ¿VILLANCICO OFICIAL?
           </div>
-          <div style={{ color: "#FFD400", fontSize: 40, fontWeight: 900, marginTop: 12 }}>
+          <div style={{ color: "#FFD400", fontSize: 40, fontWeight: 900, marginTop: 12, textShadow: "0 4px 18px rgba(0,0,0,0.85)" }}>
             DÉJALO EN LOS COMENTARIOS 👇
           </div>
         </div>
