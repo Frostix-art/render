@@ -104,12 +104,6 @@ export const CasaUp: React.FC = () => {
           startFrom={0}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
         />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.15) 55%, rgba(0,0,0,0.55) 100%)",
-          }}
-        />
         <div
           style={{
             position: "absolute",
@@ -133,12 +127,6 @@ export const CasaUp: React.FC = () => {
           src={staticFile("up_porch.mp4")}
           volume={0}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.5) 100%)",
-          }}
         />
         <div
           style={{
@@ -165,12 +153,6 @@ export const CasaUp: React.FC = () => {
           volume={0}
           startFrom={790}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.35) 50%, rgba(0,0,0,0.6) 100%)",
-          }}
         />
         <div
           style={{
@@ -222,12 +204,6 @@ export const CasaUp: React.FC = () => {
           volume={0}
           startFrom={1228}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0.65) 100%)",
-          }}
         />
         <div
           style={{
@@ -281,12 +257,6 @@ export const CasaUp: React.FC = () => {
           src={staticFile("up_casa.jpg")}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
         />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.6) 100%)",
-          }}
-        />
         <div
           style={{
             position: "absolute",
@@ -328,12 +298,6 @@ export const CasaUp: React.FC = () => {
         <Img
           src={staticFile("up_globos.jpg")}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
-        />
-        <AbsoluteFill
-          style={{
-            background:
-              "linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.15) 55%, rgba(0,0,0,0.6) 100%)",
-          }}
         />
         <div
           style={{
