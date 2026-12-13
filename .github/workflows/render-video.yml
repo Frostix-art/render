@@ -22,8 +22,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: PosadaOxxo
-  OUTPUT: posada-oxxo-2k.mp4
+  COMPOSITION: CasaUp
+  OUTPUT: casa-up-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
