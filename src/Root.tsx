@@ -16,6 +16,7 @@ import { PunchMono } from "./PunchMono";
 import { ElfoNavideno } from "./ElfoNavideno";
 import { PerritaMazatlan } from "./PerritaMazatlan";
 import { PosadaOxxo } from "./PosadaOxxo";
+import { CasaUp } from "./CasaUp";
 
 
 export const RemotionRoot: React.FC = () => {
@@ -135,6 +136,7 @@ export const RemotionRoot: React.FC = () => {
       />
       <Composition id="PerritaMazatlan" component={PerritaMazatlan} durationInFrames={2127} fps={30} width={1080} height={1920} />
       <Composition id="PosadaOxxo" component={PosadaOxxo} durationInFrames={1898} fps={30} width={1080} height={1920} />
+      <Composition id="CasaUp" component={CasaUp} durationInFrames={2400} fps={30} width={1080} height={1920} />
     </>
   );
 };
