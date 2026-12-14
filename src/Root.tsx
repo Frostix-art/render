@@ -19,6 +19,7 @@ import { PosadaOxxo } from "./PosadaOxxo";
 import { CasaUp } from "./CasaUp";
 import { GaseroNavideno } from "./GaseroNavideno";
 import { CasaLindavista } from "./CasaLindavista";
+import { NacimientoMicrobus } from "./NacimientoMicrobus";
 
 
 export const RemotionRoot: React.FC = () => {
@@ -141,6 +142,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CasaUp" component={CasaUp} durationInFrames={2400} fps={30} width={1080} height={1920} />
       <Composition id="GaseroNavideno" component={GaseroNavideno} durationInFrames={2179} fps={30} width={1080} height={1920} />
       <Composition id="CasaLindavista" component={CasaLindavista} durationInFrames={2024} fps={30} width={1080} height={1920} />
+      <Composition id="NacimientoMicrobus" component={NacimientoMicrobus} durationInFrames={1977} fps={30} width={1080} height={1920} />
     </>
   );
 };
