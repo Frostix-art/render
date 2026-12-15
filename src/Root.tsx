@@ -21,6 +21,7 @@ import { GaseroNavideno } from "./GaseroNavideno";
 import { CasaLindavista } from "./CasaLindavista";
 import { NacimientoMicrobus } from "./NacimientoMicrobus";
 import { PaprikaDesenlace } from "./PaprikaDesenlace";
+import { GrinchTlalpujahua } from "./GrinchTlalpujahua";
 
 
 export const RemotionRoot: React.FC = () => {
@@ -145,6 +146,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CasaLindavista" component={CasaLindavista} durationInFrames={2024} fps={30} width={1080} height={1920} />
       <Composition id="NacimientoMicrobus" component={NacimientoMicrobus} durationInFrames={1977} fps={30} width={1080} height={1920} />
       <Composition id="PaprikaDesenlace" component={PaprikaDesenlace} durationInFrames={1421} fps={30} width={1080} height={1920} />
+      <Composition id="GrinchTlalpujahua" component={GrinchTlalpujahua} durationInFrames={1381} fps={30} width={1080} height={1920} />
     </>
   );
 };
