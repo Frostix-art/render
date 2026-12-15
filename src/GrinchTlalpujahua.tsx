@@ -148,7 +148,7 @@ export const GrinchTlalpujahua: React.FC = () => {
         <OffthreadVideo
           src={staticFile("gri_loop.mp4")}
           volume={0}
-          startFrom={120}
+          startFrom={360}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
         />
         <div style={{ position: "absolute", top: 210, left: 40, right: 40 }}>
