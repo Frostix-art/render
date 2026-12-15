@@ -151,7 +151,7 @@ export const GrinchTlalpujahua: React.FC = () => {
           startFrom={360}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
         />
-        <div style={{ position: "absolute", top: 210, left: 40, right: 40 }}>
+        <div style={{ position: "absolute", top: 110, left: 40, right: 40 }}>
           <div
             style={{
               color: "#fff",
@@ -199,7 +199,7 @@ export const GrinchTlalpujahua: React.FC = () => {
           startFrom={240}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
         />
-        <div style={{ position: "absolute", top: 200, left: 40, right: 40 }}>
+        <div style={{ position: "absolute", top: 110, left: 40, right: 40 }}>
           <div
             style={{
               color: "#fff",
