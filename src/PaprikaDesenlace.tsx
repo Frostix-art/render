@@ -152,7 +152,7 @@ export const PaprikaDesenlace: React.FC = () => {
           startFrom={120}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
         />
-        <div style={{ position: "absolute", top: 210, left: 40, right: 40 }}>
+        <div style={{ position: "absolute", top: 620, left: 40, right: 40 }}>
           <div
             style={{
               color: "#fff",
@@ -199,7 +199,7 @@ export const PaprikaDesenlace: React.FC = () => {
           startFrom={240}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
         />
-        <div style={{ position: "absolute", top: 200, left: 40, right: 40 }}>
+        <div style={{ position: "absolute", top: 620, left: 40, right: 40 }}>
           <div
             style={{
               color: "#fff",
@@ -250,23 +250,6 @@ export const PaprikaDesenlace: React.FC = () => {
         <div
           style={{
             position: "absolute",
-            top: 120,
-            left: 40,
-            right: 40,
-            color: "#FFD400",
-            fontSize: 64,
-            fontWeight: 900,
-            lineHeight: 1.1,
-            fontFamily: "Arial Black, sans-serif",
-            textShadow: "0 4px 18px rgba(0,0,0,0.85)",
-          }}
-        >
-          ¿PERDONA INTERNET
-          <br />A LA FARMACIA?
-        </div>
-        <div
-          style={{
-            position: "absolute",
             left: 40,
             right: 40,
             bottom: 170,
@@ -274,7 +257,7 @@ export const PaprikaDesenlace: React.FC = () => {
           }}
         >
           <div style={{ color: "#fff", fontSize: 52, fontWeight: 900, textShadow: "0 4px 18px rgba(0,0,0,0.85)" }}>
-            ¿GUERRA TERMINADA…?
+            ¿PERDONA INTERNET A LA FARMACIA?
           </div>
           <div style={{ color: "#FFD400", fontSize: 40, fontWeight: 900, marginTop: 12, textShadow: "0 4px 18px rgba(0,0,0,0.85)" }}>
             DÉJALO EN LOS COMENTARIOS 👇
