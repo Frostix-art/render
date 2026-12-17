@@ -25,6 +25,7 @@ import { GrinchTlalpujahua } from "./GrinchTlalpujahua";
 import { OsoPalmera } from "./OsoPalmera";
 import { SantaDuendes } from "./SantaDuendes";
 import { PapaloteArbol } from "./PapaloteArbol";
+import { LadyPerfumeria } from "./LadyPerfumeria";
 
 
 export const RemotionRoot: React.FC = () => {
@@ -151,6 +152,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PaprikaDesenlace" component={PaprikaDesenlace} durationInFrames={1421} fps={30} width={1080} height={1920} />
       <Composition id="GrinchTlalpujahua" component={GrinchTlalpujahua} durationInFrames={1381} fps={30} width={1080} height={1920} />
       <Composition id="OsoPalmera" component={OsoPalmera} durationInFrames={1191} fps={30} width={1080} height={1920} />
+      <Composition id="LadyPerfumeria" component={LadyPerfumeria} durationInFrames={1613} fps={30} width={1080} height={1920} />
       <Composition id="PapaloteArbol" component={PapaloteArbol} durationInFrames={1209} fps={30} width={1080} height={1920} />
       <Composition id="SantaDuendes" component={SantaDuendes} durationInFrames={1223} fps={30} width={1080} height={1920} />
     </>
