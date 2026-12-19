@@ -28,6 +28,7 @@ import { PapaloteArbol } from "./PapaloteArbol";
 import { LadyPerfumeria } from "./LadyPerfumeria";
 import { BurritoSabanero } from "./BurritoSabanero";
 import { DonaPelos } from "./DonaPelos";
+import { DrSimiChona } from "./DrSimiChona";
 import { NacimientoZocalo } from "./NacimientoZocalo";
 import { LordItaliano } from "./LordItaliano";
 import { CerillitoTerminal } from "./CerillitoTerminal";
@@ -165,6 +166,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CerillitoTerminal" component={CerillitoTerminal} durationInFrames={1461} fps={30} width={1080} height={1920} />
       <Composition id="LordItaliano" component={LordItaliano} durationInFrames={1507} fps={30} width={1080} height={1920} />
       <Composition id="NacimientoZocalo" component={NacimientoZocalo} durationInFrames={1100} fps={30} width={1080} height={1920} />
+      <Composition id="DrSimiChona" component={DrSimiChona} durationInFrames={1381} fps={30} width={1080} height={1920} />
     </>
   );
 };
