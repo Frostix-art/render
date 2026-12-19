@@ -1,0 +1,13 @@
+import React from "react";
+import {AbsoluteFill,Audio,Img,OffthreadVideo,Sequence,spring,staticFile,useCurrentFrame} from "remotion";
+const FPS=30;
+const pop=(frame:number,delay=0)=>spring({frame:frame-delay,fps:FPS,config:{damping:12,stiffness:180}});
+const Chip:React.FC<{text:string}> = ({text})=>{const frame=useCurrentFrame();return <div style={{position:"absolute",top:70,left:40,background:"#FFD400",color:"#111",fontWeight:900,fontSize:42,padding:"14px 26px",borderRadius:999,transform:`scale(${pop(frame,10)})`,boxShadow:"0 10px 30px rgba(0,0,0,.45)",fontFamily:"Arial Black, sans-serif",whiteSpace:"nowrap"}}>{text}</div>};
+const Caption:React.FC<{lines:string[]}> = ({lines})=>{const frame=useCurrentFrame();return <div style={{position:"absolute",left:40,right:40,bottom:150,transform:`scale(${pop(frame)})`,transformOrigin:"bottom left"}}>{lines.map((l,i)=><div key={i} style={{display:"inline-block",background:"rgba(0,0,0,.82)",color:"#fff",fontSize:56,lineHeight:1.15,fontWeight:900,fontFamily:"Arial Black, sans-serif",padding:"8px 18px",marginBottom:8,borderRadius:12}}>{l}</div>)}</div>};
+export const CerillitoTerminal:React.FC=()=>{return <AbsoluteFill style={{background:"#0a0a0a",fontFamily:"Arial, sans-serif"}}>
+<Sequence from={0} durationInFrames={360}><OffthreadVideo src={staticFile("cer_intro.mp4")} style={{width:"100%",height:"100%",objectFit:"cover"}}/><Chip text="🔊 ESCUCHA LA TERMINAL"/><Caption lines={["PROPINA…", "¿CON TARJETA?"]}/></Sequence>
+<Sequence from={360} durationInFrames={287}><OffthreadVideo src={staticFile("cer_loop.mp4")} volume={0} startFrom={0} style={{width:"100%",height:"100%",objectFit:"cover"}}/><Chip text="💳 CERILLITO CON TERMINAL"/><Caption lines={["ALFREDO, 70 AÑOS", "VERACRUZ"]}/><Audio src={staticFile("cer_s1.mp3")}/></Sequence>
+<Sequence from={647} durationInFrames={316}><OffthreadVideo src={staticFile("cer_loop.mp4")} volume={0} startFrom={330} style={{width:"100%",height:"100%",objectFit:"cover"}}/><Chip text="TERMINAL DE $89"/><Caption lines={["GUARDADA CASI UN AÑO", "¿ERA DE JUGUETE?"]}/><Audio src={staticFile("cer_s2.mp3")}/></Sequence>
+<Sequence from={963} durationInFrames={288}><OffthreadVideo src={staticFile("cer_loop.mp4")} volume={0} startFrom={660} style={{width:"100%",height:"100%",objectFit:"cover"}}/><Chip text="MÍNIMO: $10"/><Caption lines={["LE QUEDAN POCO MÁS DE $9", "PROPINA VOLUNTARIA"]}/><Audio src={staticFile("cer_s3.mp3")}/></Sequence>
+<Sequence from={1251} durationInFrames={210}><Img src={staticFile("cer_still.jpg")} style={{width:"100%",height:"100%",objectFit:"cover"}}/><Chip text="¿EFECTIVO O TERMINAL?"/><Caption lines={["ALFREDO VIVE", "EN EL FUTURO"]}/><Audio src={staticFile("cer_s4.mp3")}/></Sequence>
+</AbsoluteFill>};
