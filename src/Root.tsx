@@ -32,6 +32,10 @@ import { DrSimiChona } from "./DrSimiChona";
 import { NacimientoZocalo } from "./NacimientoZocalo";
 import { LordItaliano } from "./LordItaliano";
 import { CerillitoTerminal } from "./CerillitoTerminal";
+import { CerillitoTerminal2 } from "./CerillitoTerminal2";
+import { LordItaliano2 } from "./LordItaliano2";
+import { NacimientoZocalo2 } from "./NacimientoZocalo2";
+import { DrSimiChona2 } from "./DrSimiChona2";
 
 
 export const RemotionRoot: React.FC = () => {
@@ -167,6 +171,10 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="LordItaliano" component={LordItaliano} durationInFrames={1507} fps={30} width={1080} height={1920} />
       <Composition id="NacimientoZocalo" component={NacimientoZocalo} durationInFrames={1100} fps={30} width={1080} height={1920} />
       <Composition id="DrSimiChona" component={DrSimiChona} durationInFrames={1381} fps={30} width={1080} height={1920} />
+      <Composition id="CerillitoTerminal2" component={CerillitoTerminal2} durationInFrames={1299} fps={30} width={1080} height={1920} />
+      <Composition id="LordItaliano2" component={LordItaliano2} durationInFrames={819} fps={30} width={1080} height={1920} />
+      <Composition id="NacimientoZocalo2" component={NacimientoZocalo2} durationInFrames={1628} fps={30} width={1080} height={1920} />
+      <Composition id="DrSimiChona2" component={DrSimiChona2} durationInFrames={1533} fps={30} width={1080} height={1920} />
     </>
   );
 };
