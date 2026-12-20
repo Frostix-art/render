@@ -36,6 +36,11 @@ import { CerillitoTerminal2 } from "./CerillitoTerminal2";
 import { LordItaliano2 } from "./LordItaliano2";
 import { NacimientoZocalo2 } from "./NacimientoZocalo2";
 import { DrSimiChona2 } from "./DrSimiChona2";
+import { ManchasPosada } from "./ManchasPosada";
+import { MissCristy } from "./MissCristy";
+import { SantaHospital } from "./SantaHospital";
+import { PinataAmealco } from "./PinataAmealco";
+
 
 
 export const RemotionRoot: React.FC = () => {
@@ -175,6 +180,10 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="LordItaliano2" component={LordItaliano2} durationInFrames={819} fps={30} width={1080} height={1920} />
       <Composition id="NacimientoZocalo2" component={NacimientoZocalo2} durationInFrames={1628} fps={30} width={1080} height={1920} />
       <Composition id="DrSimiChona2" component={DrSimiChona2} durationInFrames={1533} fps={30} width={1080} height={1920} />
+      <Composition id="ManchasPosada" component={ManchasPosada} durationInFrames={863} fps={30} width={1080} height={1920} />
+      <Composition id="MissCristy" component={MissCristy} durationInFrames={1654} fps={30} width={1080} height={1920} />
+      <Composition id="SantaHospital" component={SantaHospital} durationInFrames={1034} fps={30} width={1080} height={1920} />
+      <Composition id="PinataAmealco" component={PinataAmealco} durationInFrames={909} fps={30} width={1080} height={1920} />
     </>
   );
 };
