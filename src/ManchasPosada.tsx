@@ -18,7 +18,7 @@ export const ManchasPosada: React.FC = () => { return (
     <OffthreadVideo src={staticFile("mp_clip.mp4")} style={{width:"100%",height:"100%",objectFit:"cover"}} />
     <Chip text="¿DORMIDO O REZANDO?" />
     <Sequence from={0} durationInFrames={210}><Caption lines={["MANCHAS EN LA POSADA", "OJOS CERRADOS EN EL REZO"]} /></Sequence>
-    <Sequence from={210} durationInFrames={210}><Card title="TAMALES Y COCA" body="Su dueña contó que alcanzó tamales, refresco y su bolsa de dulces." /><Caption lines={["ESO QUE "NO REZÓ""]} /></Sequence>
+    <Sequence from={210} durationInFrames={210}><Card title="TAMALES Y COCA" body="Su dueña contó que alcanzó tamales, refresco y su bolsa de dulces." /><Caption lines={["ESO QUE «NO REZÓ»"]} /></Sequence>
     <Sequence from={420} durationInFrames={210}><Caption lines={["AGUINALDO INCLUIDO", "Y LUGAR EN LA MESA"]} /></Sequence>
     <Sequence from={630} durationInFrames={233}><Caption lines={["¿DORMIDO O DEVOTO?", "EN REDES LO DEFENDIERON"]} /></Sequence>
   </AbsoluteFill>);};

@@ -18,9 +18,9 @@ export const MissCristy: React.FC = () => { return (
     <OffthreadVideo src={staticFile("mc_clip.mp4")} style={{width:"100%",height:"100%",objectFit:"cover"}} />
     <Chip text="¿SE ROBÓ EL FESTIVAL?" />
     <Sequence from={0} durationInFrames={270}><Caption lines={["EL FUERTE, SINALOA", "FESTIVAL NAVIDEÑO"]} /></Sequence>
-    <Sequence from={270} durationInFrames={270}><Caption lines={["BAILÓ "EL BURRITO SABANERO"", "JUNTO A SUS ALUMNAS"]} /></Sequence>
+    <Sequence from={270} durationInFrames={270}><Caption lines={["BAILÓ «EL BURRITO SABANERO»", "JUNTO A SUS ALUMNAS"]} /></Sequence>
     <Sequence from={540} durationInFrames={300}><Card title="OPINIONES DIVIDIDAS" body="Unos criticaron que tapaba a las niñas; otros defendieron su entusiasmo." /><Caption lines={["¿ENTUSIASMO O EXCESO?"]} /></Sequence>
-    <Sequence from={840} durationInFrames={360}><Caption lines={["EN REDES LA IDENTIFICARON", "COMO "MISS CRISTY""]} /></Sequence>
+    <Sequence from={840} durationInFrames={360}><Caption lines={["EN REDES LA IDENTIFICARON", "COMO «MISS CRISTY»"]} /></Sequence>
     <Sequence from={1200} durationInFrames={240}><Card title="EL GIRO: ZUMBA" body="Según redes, también sería instructora de zumba. Ella no se ha pronunciado." /><Caption lines={["¿MAESTRA O COREÓGRAFA?"]} /></Sequence>
     <Sequence from={1440} durationInFrames={214}><Caption lines={["¿TEAM MISS CRISTY", "O TEAM ALUMNAS?"]} /></Sequence>
   </AbsoluteFill>);};
