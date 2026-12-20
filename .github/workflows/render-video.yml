@@ -22,8 +22,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: DrSimiChona2
-  OUTPUT: dr-simi-chona-2k.mp4
+  COMPOSITION: ManchasPosada
+  OUTPUT: manchas-posada-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
