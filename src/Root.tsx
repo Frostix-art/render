@@ -42,6 +42,7 @@ import { SantaHospital } from "./SantaHospital";
 import { PinataAmealco } from "./PinataAmealco";
 import { NinoDiosPastorela } from "./NinoDiosPastorela";
 import { GrinchRecolector } from "./GrinchRecolector";
+import { PeleaPosadaJuarez } from "./PeleaPosadaJuarez";
 
 
 
@@ -188,6 +189,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PinataAmealco" component={PinataAmealco} durationInFrames={909} fps={30} width={1080} height={1920} />
       <Composition id="NinoDiosPastorela" component={NinoDiosPastorela} durationInFrames={706} fps={30} width={1080} height={1920} />
       <Composition id="GrinchRecolector" component={GrinchRecolector} durationInFrames={217} fps={30} width={1080} height={1920} />
+      <Composition id="PeleaPosadaJuarez" component={PeleaPosadaJuarez} durationInFrames={504} fps={30} width={1080} height={1920} />
     </>
   );
 };
