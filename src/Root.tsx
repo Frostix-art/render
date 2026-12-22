@@ -44,6 +44,7 @@ import { NinoDiosPastorela } from "./NinoDiosPastorela";
 import { GrinchRecolector } from "./GrinchRecolector";
 import { PeleaPosadaJuarez } from "./PeleaPosadaJuarez";
 import { CristianBici } from "./CristianBici";
+import { LauraLeonKaraoke } from "./LauraLeonKaraoke";
 import { PerroPozo } from "./PerroPozo";
 
 
@@ -194,6 +195,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PeleaPosadaJuarez" component={PeleaPosadaJuarez} durationInFrames={504} fps={30} width={1080} height={1920} />
       <Composition id="CristianBici" component={CristianBici} durationInFrames={5420} fps={30} width={1080} height={1920} />
       <Composition id="PerroPozo" component={PerroPozo} durationInFrames={215} fps={30} width={1080} height={1920} />
+      <Composition id="LauraLeonKaraoke" component={LauraLeonKaraoke} durationInFrames={556} fps={30} width={1080} height={1920} />
     </>
   );
 };
