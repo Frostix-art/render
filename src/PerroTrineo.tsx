@@ -17,6 +17,6 @@ export const PerroTrineo: React.FC = () => { const half=Math.floor(243/2); retur
   <AbsoluteFill style={{background:"#0a0a0a",fontFamily:"Arial, sans-serif"}}>
     <OffthreadVideo src={staticFile("pt_clip.mp4")} style={{width:"100%",height:"100%",objectFit:"cover"}} />
     <Chip text="NO SUBIR AL TRINEO" />
-    <Sequence from={0} durationInFrames={half}><Caption lines={["EL LETRERO DECÍA QUE NO", "ÉL SE 243MIÓ IGUAL"]} /></Sequence>
+    <Sequence from={0} durationInFrames={half}><Caption lines={["EL LETRERO DECÍA QUE NO", "ÉL SE DURMIÓ IGUAL"]} /></Sequence>
     <Sequence from={half} durationInFrames={243-half}><Card title="EL TRINEO TIENE DUEÑO" body="Un perrito se quedó dormido sobre el trineo navideño, justo junto a los letreros de «No subir al trineo»." top={190} /></Sequence>
   </AbsoluteFill>);};
