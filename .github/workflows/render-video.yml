@@ -22,8 +22,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: CristianBici
-  OUTPUT: cristian-bici-2k.mp4
+  COMPOSITION: PerroPozo
+  OUTPUT: perro-pozo-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
@@ -59,7 +59,7 @@ jobs:
         # Bitrate fijo 6M: ~76 s × 6 Mbps ≈ 57 MB + audio, por debajo
         # del límite de 100 MB por archivo de GitHub (antes con CRF 18 el
         # video salía de 157 MB y el push a `rendered` era rechazado).
-        run: npx remotion render src/index.ts ${{ env.COMPOSITION }} out/${{ env.OUTPUT }} --codec=h264 --video-bitrate=3.2M --audio-codec=aac --scale=1.3333333333333333 --concurrency=2 --overwrite
+        run: npx remotion render src/index.ts ${{ env.COMPOSITION }} out/${{ env.OUTPUT }} --codec=h264 --video-bitrate=6M --audio-codec=aac --scale=1.3333333333333333 --concurrency=2 --overwrite
 
       - name: Upload video as artifact
         uses: actions/upload-artifact@v4
