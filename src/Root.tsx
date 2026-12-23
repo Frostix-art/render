@@ -51,6 +51,7 @@ import { PerroPozo } from "./PerroPozo";
 import { TerrenoPosada } from "./TerrenoPosada";
 import { SillasPosada } from "./SillasPosada";
 import { SantaAndadera } from "./SantaAndadera";
+import { GatoNieve } from "./GatoNieve";
 
 
 
@@ -206,6 +207,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TerrenoPosada" component={TerrenoPosada} durationInFrames={2603} fps={30} width={1080} height={1920} />
       <Composition id="SillasPosada" component={SillasPosada} durationInFrames={687} fps={30} width={1080} height={1920} />
       <Composition id="SantaAndadera" component={SantaAndadera} durationInFrames={1018} fps={30} width={1080} height={1920} />
+      <Composition id="GatoNieve" component={GatoNieve} durationInFrames={210} fps={30} width={1080} height={1920} />
     </>
   );
 };
