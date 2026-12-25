@@ -56,6 +56,7 @@ import { GatoNieve } from "./GatoNieve";
 
 import { LordPavos } from "./LordPavos";
 import { SantaPatrulla } from "./SantaPatrulla";
+import { RetroTrineo } from "./RetroTrineo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -212,6 +213,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="GatoNieve" component={GatoNieve} durationInFrames={210} fps={30} width={1080} height={1920} />
       <Composition id="LordPavos" component={LordPavos} durationInFrames={2046} fps={30} width={1080} height={1920} />
       <Composition id="SantaPatrulla" component={SantaPatrulla} durationInFrames={314} fps={30} width={1080} height={1920} />
+      <Composition id="RetroTrineo" component={RetroTrineo} durationInFrames={810} fps={30} width={1080} height={1920} />
     </>
   );
 };
