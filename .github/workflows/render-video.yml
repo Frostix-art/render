@@ -22,8 +22,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: LordPavos
-  OUTPUT: lord-pavos-2k.mp4
+  COMPOSITION: SantaPatrulla
+  OUTPUT: santa-patrulla-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
