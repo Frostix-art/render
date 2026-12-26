@@ -22,8 +22,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: SantaCaballo
-  OUTPUT: santa-caballo-2k.mp4
+  COMPOSITION: NinoPinata
+  OUTPUT: nino-pinata-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
