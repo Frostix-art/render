@@ -64,6 +64,7 @@ import { GrinchMerida } from "./GrinchMerida";
 import { PastorelaChihuahuas } from "./PastorelaChihuahuas";
 import { TamalKlein } from "./TamalKlein";
 import { GrinchCantante } from "./GrinchCantante";
+import { PinataEmpujado } from "./PinataEmpujado";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -228,6 +229,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PastorelaChihuahuas" component={PastorelaChihuahuas} durationInFrames={1035} fps={30} width={1080} height={1920} />
       <Composition id="TamalKlein" component={TamalKlein} durationInFrames={626} fps={30} width={1080} height={1920} />
       <Composition id="GrinchCantante" component={GrinchCantante} durationInFrames={1838} fps={30} width={1080} height={1920} />
+      <Composition id="PinataEmpujado" component={PinataEmpujado} durationInFrames={180} fps={30} width={1080} height={1920} />
     </>
   );
 };
