@@ -22,8 +22,8 @@ on:
   workflow_dispatch:
 
 env:
-  COMPOSITION: MetroPolar
-  OUTPUT: metro-polar-2k.mp4
+  COMPOSITION: GrinchMerida
+  OUTPUT: grinch-merida-2k.mp4
 
 # Solo un render a la vez: un push nuevo cancela el anterior, así no
 # compiten dos ejecuciones publicando en la rama `rendered`.
