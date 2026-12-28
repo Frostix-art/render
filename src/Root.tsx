@@ -69,6 +69,7 @@ import { CodyRegalos } from "./CodyRegalos";
 import { NinoDiosMision } from "./NinoDiosMision";
 import { AguinaldoMexicali } from "./AguinaldoMexicali";
 import { MedicoMaya } from "./MedicoMaya";
+import { PinataHarina } from "./PinataHarina";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -238,6 +239,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="NinoDiosMision" component={NinoDiosMision} durationInFrames={454} fps={30} width={1080} height={1920} />
       <Composition id="AguinaldoMexicali" component={AguinaldoMexicali} durationInFrames={5041} fps={30} width={1080} height={1920} />
       <Composition id="MedicoMaya" component={MedicoMaya} durationInFrames={1684} fps={30} width={1080} height={1920} />
+      <Composition id="PinataHarina" component={PinataHarina} durationInFrames={292} fps={30} width={1080} height={1920} />
     </>
   );
 };
