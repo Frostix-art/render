@@ -72,6 +72,7 @@ import { MedicoMaya } from "./MedicoMaya";
 import { PinataHarina } from "./PinataHarina";
 import { CristianDoble } from "./CristianDoble";
 import { CineVip } from "./CineVip";
+import { ChoferBoca } from "./ChoferBoca";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -244,6 +245,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PinataHarina" component={PinataHarina} durationInFrames={292} fps={30} width={1080} height={1920} />
       <Composition id="CristianDoble" component={CristianDoble} durationInFrames={1060} fps={30} width={1080} height={1920} />
       <Composition id="CineVip" component={CineVip} durationInFrames={718} fps={30} width={1080} height={1920} />
+      <Composition id="ChoferBoca" component={ChoferBoca} durationInFrames={1991} fps={30} width={1080} height={1920} />
     </>
   );
 };
