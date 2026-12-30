@@ -76,6 +76,7 @@ import { ChoferBoca } from "./ChoferBoca";
 import { Arrulladita } from "./Arrulladita";
 import { FuneralVirtual } from "./FuneralVirtual";
 import { PerritoMuros } from "./PerritoMuros";
+import { ViniHuacha } from "./ViniHuacha";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -252,6 +253,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Arrulladita" component={Arrulladita} durationInFrames={364} fps={30} width={1080} height={1920} />
       <Composition id="FuneralVirtual" component={FuneralVirtual} durationInFrames={984} fps={30} width={1080} height={1920} />
       <Composition id="PerritoMuros" component={PerritoMuros} durationInFrames={1050} fps={30} width={1080} height={1920} />
+      <Composition id="ViniHuacha" component={ViniHuacha} durationInFrames={502} fps={30} width={1080} height={1920} />
     </>
   );
 };
