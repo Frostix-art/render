@@ -80,6 +80,7 @@ import { ViniHuacha } from "./ViniHuacha";
 import { LuismiDragonball } from "./LuismiDragonball";
 import { MisticoHijo } from "./MisticoHijo";
 import { CelularTrafico } from "./CelularTrafico";
+import { MaestraElfo } from "./MaestraElfo";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -260,6 +261,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="LuismiDragonball" component={LuismiDragonball} durationInFrames={2396} fps={30} width={1080} height={1920} />
       <Composition id="MisticoHijo" component={MisticoHijo} durationInFrames={381} fps={30} width={1080} height={1920} />
       <Composition id="CelularTrafico" component={CelularTrafico} durationInFrames={306} fps={30} width={1080} height={1920} />
+      <Composition id="MaestraElfo" component={MaestraElfo} durationInFrames={422} fps={30} width={1080} height={1920} />
     </>
   );
 };
