@@ -89,6 +89,7 @@ import { TrenPuebla } from "./TrenPuebla";
 import { PinataTio } from "./PinataTio";
 import { LobitoPinamar } from "./LobitoPinamar";
 import { LanchaVallarta } from "./LanchaVallarta";
+import { NahualCablebus } from "./NahualCablebus";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -278,6 +279,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PinataTio" component={PinataTio} durationInFrames={530} fps={30} width={1080} height={1920} />
       <Composition id="LobitoPinamar" component={LobitoPinamar} durationInFrames={359} fps={30} width={1080} height={1920} />
       <Composition id="LanchaVallarta" component={LanchaVallarta} durationInFrames={404} fps={30} width={1080} height={1920} />
+      <Composition id="NahualCablebus" component={NahualCablebus} durationInFrames={882} fps={30} width={1080} height={1920} />
     </>
   );
 };
